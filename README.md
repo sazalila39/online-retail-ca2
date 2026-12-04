@@ -2,6 +2,14 @@
 
 CCT College Dublin | BSc Computing and IT | Data Visualisation and Communication | CA2
 
+## Student & Module Details
+- **Student Name:** Saraa Alila Mahmud
+- **Student Number:** 2023265
+- **Programme:** BSc Computing and IT, Stage 4
+- **Module:** Data Visualisation and Communication — CA2
+- **Lecturer:** Taufique Ahmed
+- **Video Walkthrough:** https://drive.google.com/file/d/1qhb6nhzXTBrWSk00H8CiZzDxvUfk_vzs/view?usp=sharing
+
 A Jupyter notebook that cleans a UK gift-wholesaler's transaction data (Dec 2010 - Dec 2011), explores it with
 static charts, and presents an interactive dashboard for managers.
 
@@ -22,15 +30,3 @@ python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 jupyter lab
-```
-Open `online_retail_analysis.ipynb` and choose **Run > Run All Cells**. Loading the Excel file takes up to a minute.
-The dashboard (section 5) needs a live kernel; it will not respond on a static GitHub preview.
-
-## Method in brief
-1. **Audit** the raw data (missing values, duplicates, cancellations, invalid quantities/prices, outliers).
-2. **Clean** with a logged, step-by-step waterfall (96.3% of rows kept), including removal of orders reversed within 60 minutes.
-3. **Explore** with line, bar, histogram, scatter, heatmap, Pareto and box charts, each interpreted in Markdown.
-4. **Dashboard** with ipywidgets + matplotlib: date range, country, minimum invoice value and top-N products.
-
-## Reference
-Chen, D., Sain, S.L. and Guo, K. (2012) 'Data mining for the online retail industry...', *Journal of Database Marketing & Customer Strategy Management*, 19(3), pp. 197-208.
