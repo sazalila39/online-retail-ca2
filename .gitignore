@@ -1,0 +1,15 @@
+# Data must NOT be uploaded (assignment rule)
+*.xlsx
+*.xls
+*.csv
+*.pkl
+Online_Retail*
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.idea/
